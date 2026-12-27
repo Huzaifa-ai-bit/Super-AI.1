@@ -12,7 +12,7 @@ app = Flask(__name__)
 # Reads keys securely from Render's Environment Variables
 GROQ_API_KEY = os.environ.get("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", "").strip()
 CF_ACCOUNT_ID = os.environ.get("595a38a550aed9a891d7092f6bcc54f3", "").strip()
-CF_API_TOKEN = os.environ.get("cfut_0jZHjyQ5k1BVIjH0r6DsH625eaeLsLfVFQHt0eQQ9006d7b7", "").strip()
+CF_API_TOKEN = os.environ.get("cfut_umbMXK17TqtaeYqfArg5fsHsU4n1vJxpDgakxvFjb457f16b", "").strip()
 
 def needs_web_search(query):
     """Only searches the web when the question asks for current/factual info."""
